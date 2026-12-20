@@ -103,7 +103,7 @@ export function Footer() {
               <span className="text-xl font-black text-white">EcuaCasa</span>
             </Link>
             <p className="mt-4 text-sm text-gray-400 leading-relaxed">
-              {t('hero.new_subtitle')}
+              {locale === 'en' ? 'Service temporarily paused' : 'Servicio temporalmente en pausa'}
             </p>
 
             {/* Social Icons */}
