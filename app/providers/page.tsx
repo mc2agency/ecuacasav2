@@ -5,8 +5,8 @@ import { createClient } from '@/lib/supabase/server';
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
-  title: 'Profesionales Verificados',
-  description: 'Encuentra profesionales verificados para servicios del hogar en Cuenca, Ecuador. Plomeros, electricistas, limpieza y más.',
+  title: 'Profesionales en Cuenca',
+  description: 'Encuentra profesionales para servicios del hogar en Cuenca, Ecuador. Explora perfiles y contacta directamente por WhatsApp.',
 };
 
 interface ProvidersPageProps {
@@ -50,7 +50,7 @@ export default async function ProvidersPage({ searchParams }: ProvidersPageProps
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="text-center mb-8">
           <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
-            Profesionales Verificados
+            Profesionales en Cuenca
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             Encuentra al profesional perfecto para tu proyecto

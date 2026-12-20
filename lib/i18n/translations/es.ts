@@ -20,12 +20,12 @@ export const es = {
   'hero.popular': 'Popular',
   'hero.trust_badge': 'Profesionales verificados en Cuenca',
   'hero.badge': 'Servicios para el hogar en Cuenca',
-  'hero.new_title': 'Profesionales del hogar verificados en',
+  'hero.new_title': 'Profesionales del hogar en',
   'hero.new_subtitle': 'Encuentra y contacta directamente al profesional que necesitas por WhatsApp.',
   'hero.cta_request': 'Solicitar Servicio',
   'hero.cta_providers': 'Explorar Profesionales',
   'hero.cta_properties': 'Ver Propiedades',
-  'hero.step1': 'Explora profesionales verificados',
+  'hero.step1': 'Explora profesionales',
   'hero.step2': 'Contáctalos directo por WhatsApp',
   'hero.step3': 'Coordina tu servicio',
 
@@ -40,7 +40,7 @@ export const es = {
   'cta.signup': 'Regístrate Ahora',
   'cta.learn_more': 'Más Información',
   'cta.new_title': '¿Necesitas Ayuda en Casa?',
-  'cta.new_subtitle': 'Explora profesionales verificados y contáctalos directo por WhatsApp.',
+  'cta.new_subtitle': 'Explora profesionales y contáctalos directo por WhatsApp.',
   'cta.request_service': 'Solicitar Servicio',
   'cta.browse_providers': 'Ver Profesionales',
 

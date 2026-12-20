@@ -20,12 +20,12 @@ export const en = {
   'hero.popular': 'Popular',
   'hero.trust_badge': 'Verified professionals in Cuenca',
   'hero.badge': 'Home services in Cuenca',
-  'hero.new_title': 'Verified home professionals in',
+  'hero.new_title': 'Home professionals in',
   'hero.new_subtitle': 'Find and contact the professional you need directly on WhatsApp.',
   'hero.cta_request': 'Request a Service',
   'hero.cta_providers': 'Browse Professionals',
   'hero.cta_properties': 'View Properties',
-  'hero.step1': 'Browse verified professionals',
+  'hero.step1': 'Browse professionals',
   'hero.step2': 'Contact them directly on WhatsApp',
   'hero.step3': 'Arrange your service',
 
@@ -40,7 +40,7 @@ export const en = {
   'cta.signup': 'Register Now',
   'cta.learn_more': 'Learn More',
   'cta.new_title': 'Need Help at Home?',
-  'cta.new_subtitle': 'Browse verified professionals and contact them directly on WhatsApp.',
+  'cta.new_subtitle': 'Browse professionals and contact them directly on WhatsApp.',
   'cta.request_service': 'Request a Service',
   'cta.browse_providers': 'Browse Providers',
 
