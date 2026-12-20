@@ -40,7 +40,7 @@ export const en = {
   'cta.signup': 'Register Now',
   'cta.learn_more': 'Learn More',
   'cta.new_title': 'Need Help at Home?',
-  'cta.new_subtitle': 'Browse verified professionals and contact them directly on WhatsApp.',
+  'cta.new_subtitle': 'Browse professionals and contact them directly on WhatsApp.',
   'cta.request_service': 'Request a Service',
   'cta.browse_providers': 'Browse Providers',
 
