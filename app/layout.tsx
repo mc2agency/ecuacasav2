@@ -13,11 +13,11 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: {
-    default: "EcuaCasa | Servicios para el Hogar y Propiedades en Cuenca, Ecuador",
+    default: "EcuaCasa | Servicio temporalmente en pausa",
     template: "%s | EcuaCasa",
   },
-  description: "Encuentra profesionales verificados para tu hogar y propiedades en venta y arriendo en Cuenca, Ecuador. Servicios de limpieza, electricidad, plomería, carpintería y más.",
-  keywords: "Cuenca, Ecuador, home services, plumber, electrician, cleaning, handyman, expat services, servicios del hogar, profesionales verificados, propiedades, bienes raíces",
+  description: "Servicio temporalmente en pausa. Service temporarily paused.",
+  keywords: "EcuaCasa",
   metadataBase: new URL("https://ecuacasa.com"),
   manifest: "/manifest.json",
   themeColor: "#7c3aed",
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "EcuaCasa | Servicios para el Hogar y Propiedades en Cuenca, Ecuador",
-    description: "Encuentra profesionales verificados para tu hogar y propiedades en venta y arriendo en Cuenca, Ecuador. Servicios de limpieza, electricidad, plomería, carpintería y más.",
+    title: "EcuaCasa | Servicio temporalmente en pausa",
+    description: "Servicio temporalmente en pausa. Service temporarily paused.",
     url: "https://ecuacasa.com",
     siteName: "EcuaCasa",
     locale: "es_EC",
@@ -54,8 +54,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EcuaCasa | Servicios para el Hogar y Propiedades en Cuenca, Ecuador",
-    description: "Encuentra profesionales verificados para tu hogar y propiedades en venta y arriendo en Cuenca, Ecuador.",
+    title: "EcuaCasa | Servicio temporalmente en pausa",
+    description: "Servicio temporalmente en pausa. Service temporarily paused.",
     images: ["/og-image.png"],
   },
   robots: {
