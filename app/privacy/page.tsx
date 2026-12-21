@@ -13,7 +13,7 @@ export default function PrivacyPage() {
 
         <div className="prose prose-gray max-w-none">
           <p className="text-lg text-gray-600 mb-8">
-            Última actualización: Enero 2025
+            Texto de la política: enero de 2025; contacto actualizado durante la pausa. El directorio y las solicitudes de servicios están temporalmente en pausa.
           </p>
 
           <section className="mb-8">
@@ -86,8 +86,7 @@ export default function PrivacyPage() {
           <section className="mb-8">
             <h2 className="text-2xl font-bold text-gray-900 mb-4">7. Contacto</h2>
             <p className="text-gray-600">
-              Si tiene preguntas sobre esta política de privacidad, puede contactarnos a través de
-              nuestra página de contacto o enviando un mensaje por WhatsApp.
+              Si tiene preguntas sobre esta política de privacidad, puede contactarnos por correo electrónico en info@ecuacasa.com.
             </p>
           </section>
 
