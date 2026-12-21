@@ -13,7 +13,7 @@ export default function TermsPage() {
 
         <div className="prose prose-gray max-w-none">
           <p className="text-lg text-gray-600 mb-8">
-            Última actualización: Febrero 2026
+            Texto de los términos: febrero de 2026. El directorio y las solicitudes de servicios están temporalmente en pausa.
           </p>
 
           <section className="mb-8">
